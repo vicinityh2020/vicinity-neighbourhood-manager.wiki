@@ -1,4 +1,3 @@
-# Deploy instance of the platform in a virtual machine
 If you are interested to deploy private instance of VICINITY Neighbourhood Manager please follow the following guideline.
 In case you just want to make use of the platform please proceed to the next section of the wiki.
 
