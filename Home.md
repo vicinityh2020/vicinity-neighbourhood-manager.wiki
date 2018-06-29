@@ -1,8 +1,8 @@
 # VICINITY Neighbourhood Manager
 
-VICINITY Neighbourhood Manager is a web-based application that gives VICINITY platform users an intuitive visual control add-value service access to their devices connected to VICINITY Platform to collect data and control them.
+VICINITY Neighbourhood Manager is a web-based application that creates a platform for users an their IoT infrastructures with an intuitive visual control. The users can contract added-value services that can access their devices connected to the VICINITY Platform to collect data and control them.
 
-In VICINITY Neighbourhood Manager as in the regular social networks of users (organization), their services and devices. It is possible to establish partnerships with other users and controll access to their devices with them. 
+In VICINITY Neighbourhood Manager, as in regular social networks, it is possible to establish partnerships with other users and gain read or control access to their devices. 
 
 The users can set privacy levels to each device and service they have registered in VICINITY. The privacy levels range from:
 
