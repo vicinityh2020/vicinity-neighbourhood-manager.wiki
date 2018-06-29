@@ -16,4 +16,4 @@ In order to register device and service user needs to create so called gateway a
 * [VICINITY Gateway API](TBD);
 * [VICINITY Neighbourhood Manager API](https://documenter.getpostman.com/view/2413103/vcnt-api-documentation/RVg29U8c).
 
-VICINITY Neighbourhood Manager is publicly accessible over [internet](https://vicinity.bavenir.eu).
+VICINITY Neighbourhood Manager is publicly accessible over the [internet](https://vicinity.bavenir.eu).
