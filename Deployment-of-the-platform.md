@@ -2,12 +2,12 @@ If you are interested to deploy private instance of VICINITY Neighbourhood Manag
 In case you just want to make use of the platform please proceed to the next section of the wiki.
 
 ### Linux machine. Tested in Debian Jessie and Ubuntu
- 
+
 ## Pre-requisites
 
 * [GIT](https://git-scm.com/)
 * [NodeJS](http://nodejs.org/)
-  
+
 ## Get the web application
 #### Create and navigate to the folder where the repository should be cloned:
  * mkdir /var/www
@@ -19,7 +19,7 @@ In case you just want to make use of the platform please proceed to the next sec
 * cd /var/www/vicinity/vicinityManager/client/app
 * sudo vim env.js
 * Comment all the lines except the first
-* Add at the bottom: this._env.apiUrl = "http://<IP>:<PORT>"
+* Add at the bottom: this.env.apiUrl = "http://<IP>:<PORT>"
 
 ## Install and configure Mongo DB
 #### Install
@@ -36,25 +36,25 @@ gpg:               imported: 1  (RSA: 1)
 * WARNING: It may change depending on the Linux distribution
 * echo "deb http://repo.mongodb.org/apt/debian jessie/mongodb-org/3.4 main" | sudo tee /etc/apt/sources.list.d/mongodb-org-3.4.list
 ###### After adding the repository details, update the packages list and install the MongoDB package.
-* sudo apt-get update 
+* sudo apt-get update
 * sudo apt-get install -y mongodb-org
 ###### Once MongoDB installs, start the service, and ensure it starts when your server reboots:
 * sudo systemctl enable mongod.service
 * sudo systemctl start mongod
 * sudo systemctl status mongod – Check it runs properly
- 
+
 #### VERY IMPORTANT
 ###### Create target folders for mongo and give permissions to the mongo user on that folders.   
-* Mkdir /data/db 
+* Mkdir /data/db
 * Chown -R mongodb:mongodb /data/db
-* Chown -R mongodb:mongodb /var/lib/mongodb 
+* Chown -R mongodb:mongodb /var/lib/mongodb
 #### Configuration file -- /etc/mongod.conf
 ###### Set paths to:
 * Storage --> dbPath: /data/db
 * SystemLog --> path: /var/log/mongodb/mongod.log
 
 ## Run the client
-#### Install Angular Web App 
+#### Install Angular Web App
 * sudo npm install -g bower
 * cd /var/www/vicinity/vicinityManager/client
 * sudo bower install --allow-root
@@ -91,7 +91,7 @@ location / {
 try_files $uri $uri/ =404;
 }
 }
-  
+
 ```
 #### Run the service
 * sudo rm /etc/nginx/sites-enabled/default
@@ -102,13 +102,13 @@ try_files $uri $uri/ =404;
 * cd /var/www/vicinity/vicinityManager/server
 * sudo npm install
 
-#### Install forever 
+#### Install forever
 * npm install –g forever
 * sudo mkdir /var/run/forever
 
-#### Create a service 
+#### Create a service
 * sudo touch /etc/init.d/vcnt_server
-* sudo chmod a+x /etc/init.d/ vcnt_server 
+* sudo chmod a+x /etc/init.d/ vcnt_server
 * sudo update-rc.d vcnt_server defaults
 
 #### Script
@@ -169,7 +169,7 @@ export jwtTokenSecret=<YOUR JWT SECRET>
 export semanticRepoUrl=<YOUR SEMANTIC REPOSITORY URL>
 # SMTP configuration
 export smtpHost=<SMTP SERVER HOST>
-export smtpUser=<SMTP SERVER USER> 
+export smtpUser=<SMTP SERVER USER>
 export smtpPassword=<SMTP SERVER PASSWORD>
 export mailServer=<NO REPLY MAIL>
 
@@ -253,7 +253,7 @@ db. useraccounts.insert({
 ###### Find organisation and copy the Mongo Id
 * db.useraccounts.find({organisation: organisationName}).pretty()
 ###### Insert first user – In the user collection
-  
+
 ```
   db.users.insert({
     "email" : "admin@admin.com",
@@ -262,9 +262,9 @@ db. useraccounts.insert({
     "location" : "test",
     "authentication" : {
         "hash" : REQUEST FIRST PASSWORD TO BAVENIR,
-        "principalRoles" : [ 
-            "user", 
-            "devOps", 
+        "principalRoles" : [
+            "user",
+            "devOps",
             "administrator"
         ]
     },
@@ -280,5 +280,5 @@ db. useraccounts.insert({
 
 ###### Add your new user to the organisation
 * db.useraccounts.update({'organisation': organisationName},{'accountOf': { $push:{'id': < user MongoId >, 'extid': "admin@admin.com" }}})
-###### Try to log in 
-* Navigate your browser to the app domain and use the mail and password to do the first log in. 
+###### Try to log in
+* Navigate your browser to the app domain and use the mail and password to do the first log in.
