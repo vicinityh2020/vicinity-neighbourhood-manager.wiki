@@ -1,5 +1,5 @@
 <div>
-<span><img src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/blob/master/vicinityManager/client/app/img/logos/logo_eu.jpg"/></span>
+<span><img src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-eu.png"/></span>
 <span>This project has received funding from the European Union’s Horizon 2020 Framework Programme for Research and Innovation under grant agreement no 688467 and no 731285.</span>
 </div>
 <br>
