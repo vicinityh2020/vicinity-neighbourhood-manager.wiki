@@ -1,10 +1,6 @@
 1. [Home](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki)
 2. [Build the platform](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Build-the-platform)
-    * [Platform deployment](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Deployment-of-the-platform)
-    * [Other configuration options](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Other-configuration-settings)
-3. Platform introduction
-    * Platform overview
-    * Architecture (entities relation and description)
+3. [Platform introduction](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-introduction)
 4. Registration
     * Registration of organisations
     * Registration of new users
