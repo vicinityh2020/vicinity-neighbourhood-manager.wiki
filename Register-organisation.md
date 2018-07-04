@@ -8,6 +8,7 @@ This is the basic registration for new organisations interested in joining the I
 
 3. You will receive a mail stating whether your request was accepted or rejected. If accepted you need to click the validate button.
 
+![Login](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-register-process.png)
 4. You will be navigated to the browser and prompted with a success message.
 
 5. Now you can log in the platform.
