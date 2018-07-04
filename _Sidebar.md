@@ -1,10 +1,7 @@
 1. [Home](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki)
 2. [Build the platform](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Build-the-platform)
 3. [Platform introduction](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-introduction)
-4. Registration
-    * Registration of organisations
-    * Registration of new users
-    * Quick registration for API developers
+4. [Registration](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Registration)
 5. Organisation and user management
     * Organisation properties
     * User properties and roles
