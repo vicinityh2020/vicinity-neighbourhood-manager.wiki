@@ -3,7 +3,6 @@ This section covers the possible ways to register an organisation or a user in t
 ---
 
 * ### [Register an organisation](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Register-organisation)
-* ### [Register a user](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Register-user)
 * ### [Invite an organisation](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Invite-organisation)
 * ### [Invite a user to your organisation](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Invite-user)
 * ### [Quick registration for API developers](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Quick-registration)
