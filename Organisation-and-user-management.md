@@ -2,10 +2,10 @@ This section is focus on the organisations and user. First their properties will
 
 ---
 
-* ### [Organisation properties]()
-* ### [User properties and roles]()
-* ### [Organisation management]()
-* ### [User management]()
+* ### [Organisation properties](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Organisation-properties)
+* ### [User properties and roles](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/User-properties)
+* ### [Organisation management](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Organisation-management)
+* ### [User management](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/User-management)
 
 ---
 
