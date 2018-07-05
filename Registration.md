@@ -9,6 +9,6 @@ This section covers the possible ways to register an organisation or a user in t
 ---
 
 <div align="right">
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">⬅️</a>
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">➡️</a>
+<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-introduction">⬅️</a>
+<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Organisation-and-user-management">➡️</a>
 </div>
