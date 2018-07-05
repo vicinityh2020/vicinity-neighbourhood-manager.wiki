@@ -13,8 +13,4 @@
         * Item properties and roles
         * Item management
     * Contracts
-9. FAQ
-    * Recover password
-    * Remember me
-    * Change password
-    * Change contact mail
+9. [FAQ](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Faq)
