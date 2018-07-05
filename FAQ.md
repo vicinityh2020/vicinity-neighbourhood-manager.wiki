@@ -9,3 +9,9 @@ Find information about how to resolve common issues or use certain functionaliti
 * [Can I keep a session open in my browser?](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Keep-session-open)
 * [How can I use the platorm REST API?](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-API)
 * Change contact mail
+
+---
+
+<div align="right">
+<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Infrastructure-management">⬅️</a>
+</div>
