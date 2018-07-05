@@ -19,3 +19,10 @@ In order to register device and service user needs to create so called gateway a
 * [VICINITY Neighbourhood Manager API](https://documenter.getpostman.com/view/2413103/vcnt-api-documentation/RVg29U8c).
 
 VICINITY Neighbourhood Manager is publicly accessible over the [internet](https://vicinity.bavenir.eu).
+
+---
+
+<div align="right">
+<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Build-the-platform">➡️</a>
+</div>
+
