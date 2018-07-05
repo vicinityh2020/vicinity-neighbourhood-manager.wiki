@@ -34,12 +34,25 @@ The organisation is linked to other entities as previously mentioned.
 <tr><th>Relation</th><th>Description</th></tr>
 <tr><td>Gateways</td><td>All the infrastructures registered under the organisation</td></tr> 
 <tr><td>Users</td><td>All the users registered under the organisation</td></tr>
-<tr><td>Friends</td><td>Other organisations that agreed to be partners</td></tr>
+<tr><td>Partners</td><td>Other organisations that agreed to be partners</td></tr>
 <tr><td>Notifications</td><td>Some actions trigger notifications that are sent to the whole organisation</td></tr>
-<tr><td>Audits</td><td>Keeps track of relevant events for the organisation</td></tr>
+<tr><td>Audits</td><td>Keeps track of relevant events for the organisation (History)</td></tr>
 </table>
+
+To visually see all these relationships in the UI is very easy, see below how:
+
+* Partners, audits and users: Directly in the organisation profile.
+
+<div align="center"><img alt="relations 1" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-profile-relations.png"/></div>
+
+* Gateways: In the side menu there is a tab dedicated to them. You need to be system integrator to see this menu.
+
+<div align="center"><img alt="relations 2" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gateways.png"/></div>
+
+* Notifications: The bell on the top menu shows all notifications addressed to the organisation.
+
+<div align="center"><img alt="relations 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-notifications.png"/></div> 
 
 </details>
 
 ---
-
