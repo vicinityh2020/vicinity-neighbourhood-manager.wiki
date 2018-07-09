@@ -18,10 +18,13 @@ An organisation can have many users, and each of them can play one or several ro
 <tr><td>Visibility*</td><td>Who can see the user in the platform</td><td>YES</td></tr>
 </table>
 <br>
-(*) The visibility of the user has to be always higher than the visibility of its devices and services. Therefore if there is an attempt to give a device public visibility while the user is private or only visible to friends, there will be a warning notification stating the issue.
+
+(*) <b>The visibility of the user has to be always higher than the visibility of its devices and services.</b> Therefore if there is an attempt to give a device public visibility while the user is private or only visible to friends, there will be a warning notification stating the issue.
+<br>
 
 Some of the properties can be modified/updated. To do so navigate to the user profile and update them using the edit buttons. The avatar can be updated by clicking over it. Note that **_only a user can update its own properties._** An exception to this rule are the roles, which will be explained in the next section.
 <br>
+
 <div align="center"><img alt="org profile" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-user-properties.png"/></div>  
 
 </details>
