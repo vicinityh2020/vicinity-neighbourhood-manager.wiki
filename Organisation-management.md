@@ -22,19 +22,58 @@ Any user can request to establish a friendship between its organisation and any 
 * Request partnership 
 <br>
 
-<div align="center"><img alt="friend request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-request.png"/></div>
-<br>  
-
-* Request partnership 
+You are initiating the partnership process
 <br>
 
 <div align="center"><img alt="friend request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-request.png"/></div>
 <br>  
 
+* Manage partnership 
+<br>
+
+You receive a partnership request
+<br>
+
+<div align="center"><img alt="friend manage" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-manage.png"/></div>
+<br>
+
+Also possible to manage the request from the notifications.
+<br>
+
+<div align="center"><img alt="friend manage" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-notification.png"/></div>
+<br>
+  
+
+* Cancel partnership 
+<br>
+
+You decide to stop a partnership
+<br>
+
+<div align="center"><img alt="friend cancel" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-cancel.png"/></div>
+<br> 
+
+* Cancel partnership request
+<br>
+
+You decide to stop a partnership request
+<br>
+
+<div align="center"><img alt="friend request cancel" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-cancel-request.png"/></div>
+<br>   
 
 </details>
 
+<details>
+<summary>Remove organisation</summary>
+<br>
 
+Users with the administrator role can proceed to remove an organisation from the organisation profile.
+<br>
+
+<div align="center"><img alt="org remove" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-profile-remove.png"/></div>  
+
+</details>
 
 ---
 
