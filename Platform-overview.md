@@ -42,11 +42,4 @@ The objective is to just to give some orientation to the future users, in the fo
 
 ---
 
-<div align="right">
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">⬅️</a>
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">➡️</a>
-</div>
-
----
-
 <div align="right"><a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-introduction">⬆️</a></div>
