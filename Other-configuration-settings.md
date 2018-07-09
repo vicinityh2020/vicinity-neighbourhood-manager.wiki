@@ -183,3 +183,7 @@ Note, bower packages are installed by npm install.
 'node-debugger:step-out' (shift-F11)
 'node-debugger:attach'
 ```
+
+---
+
+<div align="right"><a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Build-the-platform">⬆️</a></div>
