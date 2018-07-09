@@ -282,3 +282,7 @@ db. useraccounts.insert({
 * db.useraccounts.update({'organisation': organisationName},{'accountOf': { $push:{'id': < user MongoId >, 'extid': "admin@admin.com" }}})
 ###### Try to log in
 * Navigate your browser to the app domain and use the mail and password to do the first log in.
+
+---
+
+<div align="right"><a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Build-the-platform">⬆️</a></div>
