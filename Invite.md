@@ -30,3 +30,4 @@ In order to initiate an invitation you should click in an icon located at the to
 
 ---
 
+<div align="right"><a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Registration">⬆️</a></div>
