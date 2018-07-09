@@ -20,11 +20,6 @@ To complement the social features of the platform there are other 2 entities for
 The relation between entities can be seen in the following picture:
 ![Hierarchy](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-architecture.png)
 
----
+ ---
 
-<div align="right">
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">⬅️</a>
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">➡️</a>
-</div>
-
- 
+<div align="right"><a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-introduction">⬆️</a></div>
