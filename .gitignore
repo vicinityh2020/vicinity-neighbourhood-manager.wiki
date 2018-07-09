@@ -70,3 +70,6 @@ npm-debug.log
 
 # Ignore gimp files
 /Images/*.xcf
+
+# Ignores DS store
+.DS_Store
