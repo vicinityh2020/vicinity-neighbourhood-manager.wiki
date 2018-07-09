@@ -85,7 +85,7 @@ Additionally there is a role granted by the platform administrator:
     * A service provider cannot be removed until the user does not have any services under its responsibility. The services can be either deleted, disabled or moved to another user.
     * A infrastructure operator cannot be removed until all contracts it is responsible for are either moved to other infrastructure operator or cancelled.
 
-### Where can be the roles changed
+### Where can the roles be changed?
 
 As mentioned, only administrators can add/remove roles. Otherwise the process is simple and it is located under the organisation profile.
 <br>
