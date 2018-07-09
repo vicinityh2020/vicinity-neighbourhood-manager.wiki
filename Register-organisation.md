@@ -22,7 +22,4 @@ This is the basic registration for new organisations interested in joining the I
 
 ---
 
-<div align="right">
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">⬅️</a>
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki">➡️</a>
-</div>
+<div align="right"><a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Registration">⬆️</a></div>
