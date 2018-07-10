@@ -62,37 +62,29 @@ For system integrators using the Open Gateway API there are calls that return al
 <summary>Manage</summary>
 <br>
 
-The organisation is linked to other entities as previously mentioned. 
+Here we will focus on the highlighted area of the example picture. Those are the actions that can be done over the gateway.
+
+1. In the first place there is creating a new gateway. The process is simple just follow these steps:
+    * Add a name
+    * Select a type
+    * Give a password
+    * Submit the form
+
+<br>
+<div align="center"><img alt="gateway 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-create.png"/></div>
 <br>
 
-<table>
-<tr><th>Relation</th><th>Description</th></tr>
-<tr><td>Gateways</td><td>All the infrastructures registered under the organisation</td></tr> 
-<tr><td>Users</td><td>All the users registered under the organisation</td></tr>
-<tr><td>Partners</td><td>Other organisations that agreed to be partners</td></tr>
-<tr><td>Notifications</td><td>Some actions trigger notifications that are sent to the whole organisation</td></tr>
-<tr><td>Audits</td><td>Keeps track of relevant events for the organisation (History)</td></tr>
-</table>
+2. In the second place, there is a view/modify option. When clicking a new view opens with the gateway detail:
+
+<br>
+<div align="center"><img alt="gateway 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-profile.png"/></div>
 <br>
 
-To visually see all these relationships in the UI is very easy, see below how:
+If we click over modify the view changes and it is possible to update the name, type and password of the gateway.
 
-* Partners, audits and users: Directly in the organisation profile.
 <br>
-
-<div align="center"><img alt="relations 1" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-profile-relations.png"/></div>
+<div align="center"><img alt="gateway 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-modify.png"/></div>
 <br>
-
-* Gateways: In the side menu there is a tab dedicated to them. You need to be system integrator to see this menu.
-<br>
-
-<div align="center"><img alt="relations 2" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gateways.png"/></div>
-<br>
-
-* Notifications: The bell on the top menu shows all notifications addressed to the organisation.
-<br>
-
-<div align="center"><img alt="relations 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-notifications.png"/></div> 
 
 </details>
 
