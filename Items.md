@@ -47,7 +47,7 @@ The items belong to a gateway and to a user. It can have contracts and audits.
 <summary>Manage</summary>
 <br>
 
-### Visibility
+### Status & visibility
 
 An item can go through several status and visibility levels, see the table below to understand some of the possible actions and effects in the item lifecycle. 
 
@@ -65,11 +65,27 @@ An item can go through several status and visibility levels, see the table below
 
 **_IMPORTANT: In order to assign a visibility level the device must be enabled. As well, it is important to remember that the visibility level of a device must remain lower than the visibility of its user._**
 
-1. Status 
+1. Status
 
 There are three possible status for an item:
 
-* Disabled: When an item has just been registered, it appears as disabled in the platform. An item can be disabled by its owner anytime. Being disabled means that the item is private and is not visible in the P2P network.
+* Disabled: When an item has just been registered, it appears as disabled in the platform. An item can be disabled by its owner anytime. Being disabled means that the item is private and is not visible in the P2P network. Furthermore a disabled item does not have owner assigned in the platform.
+
+* Enabled: When a user claims an item, this turns to the enabled status. Now it is possible to change the visibility level and use it in contracts.
+
+* Deleted: The owner of the item can decide to remove it from the platform. This will remove the item from all existing contracts and it will make it no longer visible in the platform. This action can also be triggered using the agent.
+
+2. Visibility
+
+There are also three visibility levels:
+
+* Private: Only my organisation can see the item.
+
+* Visible for friends: Other organisations that are partners with mine can see the item and request its data making use of a contract.
+
+* Public: All organisations can see the item and request its data making use of a contract.
+
+To change the visibility go to the item profile and use the option highlighted. Remember to enable the device and set the visibility of your user adequately.
 
 ### Move an item
 
