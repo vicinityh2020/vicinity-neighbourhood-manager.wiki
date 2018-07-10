@@ -78,7 +78,7 @@ There are 6 user roles in the platform:
 
 Additionally there is a role granted by the platform administrator:
 
-* superUser: This role is reserved for developers interested in using the API. With this role is possible to use a faster registration method.
+* superUser: This role is reserved for developers interested in using the API. With this role, it is possible to use a faster registration method.
 
 ### Important notes regarding roles 
 
@@ -87,16 +87,6 @@ Additionally there is a role granted by the platform administrator:
     * A device owner cannot be removed until the user does not have any devices under its responsibility. The devices can be either deleted, disabled or moved to another user.
     * A service provider cannot be removed until the user does not have any services under its responsibility. The services can be either deleted, disabled or moved to another user.
     * A infrastructure operator cannot be removed until all contracts it is responsible for are either moved to other infrastructure operator or cancelled.
-
-### Where can the roles be changed?
-
-As mentioned, only administrators can add/remove roles. Otherwise the process is simple and it is located under the organisation profile.
-<br>
-
-<div align="center"><img alt="roles 1" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-role-mgmt.png"/></div> 
-
-<br>
-<div align="center"><img alt="roles 2" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-role-mgmt-update.png"/></div> 
 
 </details>
 
