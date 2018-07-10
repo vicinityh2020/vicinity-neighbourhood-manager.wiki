@@ -80,14 +80,6 @@ Additionally there is a role granted by the platform administrator:
 
 * superUser: This role is reserved for developers interested in using the API. With this role, it is possible to use a faster registration method.
 
-### Important notes regarding roles 
-
-* There must be in all moments at least one organisation administrator.
-* There are some roles that cannot be removed if the user is still bound to some of its responsibilities, i.e:
-    * A device owner cannot be removed until the user does not have any devices under its responsibility. The devices can be either deleted, disabled or moved to another user.
-    * A service provider cannot be removed until the user does not have any services under its responsibility. The services can be either deleted, disabled or moved to another user.
-    * A infrastructure operator cannot be removed until all contracts it is responsible for are either moved to other infrastructure operator or cancelled.
-
 </details>
 
 ---
