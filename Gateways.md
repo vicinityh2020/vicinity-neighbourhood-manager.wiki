@@ -14,6 +14,7 @@ and from this view it is possible to manage all the gateways. The image below is
 
 <br>
 <div align="center"><img alt="gateway 2" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-view.png"/></div>
+<div align="center">Example figure</div>
 <br>
 
 
@@ -23,30 +24,42 @@ and from this view it is possible to manage all the gateways. The image below is
 <summary>Properties</summary>
 <br>
 
+As we can see in the example figure there are 3 main properties.
+
 <br>
 <table>
 <tr><th>Property</th><th>Description</th><th>Update</th></tr>
-<tr><td>Name</td><td>Organisation name</td><td>NO</td></tr> 
-<tr><td>CID</td><td>External ID</td><td>NO</td></tr>
-<tr><td>BID* </td><td>Business ID</td><td>NO</td></tr>
-<tr><td>Avatar</td><td>Organisation logo</td><td>YES</td></tr>
-<tr><td>Location</td><td>Country or city</td><td>YES</td></tr>
-<tr><td>Notes</td><td>Information about the organisation</td><td>YES</td></tr>
-<tr><td>Skin color</td><td>Account app colour</td><td>YES</td></tr>
+<tr><td>Name</td><td>Friendly name</td><td>YES</td></tr> 
+<tr><td>ADID*</td><td>External ID</td><td>NO</td></tr>
+<tr><td>Type</td><td>Indicates to which project belongs the infrastructure</td><td>YES</td></tr>
 </table>
 <br>
 
-(*) If your organisation/association lacks BID or your are a legal person skip this field. You will be granted a random number.
-
-Some of the properties can be modified/updated. To do so navigate to the organisation profile and update them using the edit buttons. The avatar can be updated by clicking over it. Note that **_in order to update the organisation profile you need to have the administrator role._**
-<br>
-
-<div align="center"><img alt="org profile" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-profile.png"/></div>  
+(*) This is an important field because when initialising the agent/adapter, this ID will be used in the authentication credentials together with the password. The password will be introduced by the system integrator when creating the gateway entity and will not be stored by the web application.
 
 </details>
 
 <details>
 <summary>Relationships</summary>
+<br>
+
+The gateway belongs to an organisation and at the same time can have several items (devices and services). 
+<br>
+
+<table>
+<tr><th>Relation</th><th>Description</th></tr>
+<tr><td>Items</td><td>All the smart components and services</td></tr> 
+</table>
+<br>
+
+In the example picture it is possible to see the count of items for each gateway, in addition, each item has in the profile the name and ADID of its gateway.
+
+For system integrators using the Open Gateway API there are calls that return all items registered under the agent/adapter among other interesting options.
+
+</details>
+
+<details>
+<summary>Manage</summary>
 <br>
 
 The organisation is linked to other entities as previously mentioned. 
