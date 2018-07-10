@@ -86,6 +86,8 @@ If we click over modify the view changes and it is possible to update the name, 
 <div align="center"><img alt="gateway 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-modify.png"/></div>
 <br>
 
+3. At last, it is possible to remove a gateway from the platform.
+
 </details>
 
 ---
