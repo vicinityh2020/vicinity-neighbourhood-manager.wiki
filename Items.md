@@ -63,7 +63,9 @@ An item can go through several status and visibility levels, see the table below
 </table>
 <br>
 
-**_IMPORTANT: In order to assign a visibility level the device must be enabled. As well, it is important to remember that the visibility level of a device must remain lower than the visibility of its user._**
+**_IMPORTANT: In order to assign a visibility level the device must be enabled. As well, it is important to remember that the visibility level of a device must remain lower than the visibility of its user owner._**
+
+Now we will see the all possible status and visibility levels and how to change them from the item profile.
 
 1. Status
 
@@ -89,7 +91,22 @@ To change the visibility go to the item profile and use the option highlighted. 
 
 ### Move an item
 
-### See the items
+It is possible to change the owner or gateway of an item without interfering existing contracts or doing any additional changes. For that it is necessary to be the current owner of the device or an organisation administrator. Nevertheless, there are some conditions that have to be met:
+* Case of changing a gateway: New gateway needs to have the same type. I.e: Vicinity agent to Vicinity agent.
+* Case of changing owner: New user need to have device owner or service provider role (Depending on the item you are moving). The privacy level of the item you are moving will be reduced if the new user has lower visibility, be aware that this can cause that your device will be removed from some contracts. **_Check the visibility of the new user to avoid issues._** 
+
+Moving an item can be specially useful in the situation of a leaving employee or change of responsibilities within an organisation. The status of the items under the responsibility of this person will remain unchanged, but we can have a different person in charge.
+
+To move an item go to the item profile and select one of the options in the move item menu. When you click over change owner or change gateway, you will see a dropdown menu where you can select the desired option and finish the process by clicking save. **_Note that if the device is disabled you will only be able to change the gateway because there is no item owner at the moment._**
+ 
+### See the platform items
+
+In the sidebar menu, there are two tabs for the items: Devices (Orange widget) and services (Yellow widget). These views show your items, public items and items of your friends that are flagged as "visible for friends". There are as well filtering options.
+
+<br>
+<div align="center"><img alt="items 1" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-items-sidebar-view.png"/></div>
+<br>
+
 
 </details>
 
