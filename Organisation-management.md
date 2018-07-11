@@ -31,7 +31,7 @@ You are initiating the partnership process
 * Manage partnership 
 <br>
 
-You receive a partnership request
+You receive a partnership request. You can see if you have requests in the notifications area.
 <br>
 
 <div align="center"><img alt="friend manage" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-manage.png"/></div>
@@ -47,7 +47,7 @@ Also possible to manage the request from the notifications.
 * Cancel partnership 
 <br>
 
-You decide to stop a partnership
+You decide to stop a partnership. The other party will receive a notification.
 <br>
 
 <div align="center"><img alt="friend cancel" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-cancel.png"/></div>
@@ -56,7 +56,7 @@ You decide to stop a partnership
 * Cancel partnership request
 <br>
 
-You decide to stop a partnership request
+You decide to stop a partnership request.
 <br>
 
 <div align="center"><img alt="friend request cancel" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-friendship-cancel-request.png"/></div>
