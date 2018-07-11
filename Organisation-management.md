@@ -71,7 +71,7 @@ You decide to stop a partnership request.
 Users with the administrator role can proceed to remove an organisation from the organisation profile.
 <br>
 
-<div align="center"><img alt="org remove" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-profile-remove.png"/></div>  
+<div align="center"><img alt="org remove" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-org-profile-remove.png" width="400" height="800"/></div>  
 
 </details>
 
