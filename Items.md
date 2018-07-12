@@ -91,13 +91,13 @@ An item can go through several status and visibility levels, see the table below
 
 <br>
 <table>
-<tr><th>Action</th><th>Visibility</th><th>Status</th></tr>
-<tr><td>Agent registers item in platform</td><td>Private</td><td>Disabled</td></tr> 
-<tr><td>User enables item</td><td>Private</td><td>Enabled</td></tr>
-<tr><td>User makes item visible for friends</td><td>Visible for friends</td><td>Enabled</td></tr>
-<tr><td>User makes item public</td><td>Public</td><td>Enabled</td></tr>
-<tr><td>User disables item</td><td>Private</td><td>Disabled</td></tr>
-<tr><td>User deletes item</td><td>N/A</td><td>Deleted</td></tr>
+<tr><th>Action</th><th>Visibility</th><th>Status</th><th>hasGateway</th><th>hasOwner</th></tr>
+<tr><td>Agent registers item in platform</td><td>Private</td><td>Disabled</td><td>YES</td><td>NO</td></tr> 
+<tr><td>User enables item</td><td>Private</td><td>Enabled</td><td>YES</td><td>YES</td></tr>
+<tr><td>User makes item visible for friends</td><td>Visible for friends</td><td>Enabled</td><td>YES</td><td>YES</td></tr>
+<tr><td>User makes item public</td><td>Public</td><td>Enabled</td><td>YES</td><td>YES</td></tr>
+<tr><td>User disables item</td><td>Private</td><td>Disabled</td><td>YES</td><td>NO</td></tr>
+<tr><td>User deletes item</td><td>N/A</td><td>Deleted</td><td>NO</td><td>NO</td></tr>
 </table>
 <br>
 
