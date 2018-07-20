@@ -21,7 +21,9 @@ The objective is to just to give some orientation to the future users, in the fo
 <details>
 <summary>Registration</summary>
 
-<p>Here you can register a new organisation. After filling all the boxes (all are mandatory), you will need to wait until the webmaster approves your request. Then you will receive a mail to validate the registration. Shares the navigation options and the background with the login.</p>
+<p>Here you can register a new organisation. After filling all the boxes, you will need to wait until the webmaster approves your request. Then you will receive a mail to validate the registration. Shares the navigation options and the background with the login.</p>
+
+<b>All fields are mandatory.</b>
 
 <div align="center"><img src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-register.png" alt="Registration Page"></img></div>
 

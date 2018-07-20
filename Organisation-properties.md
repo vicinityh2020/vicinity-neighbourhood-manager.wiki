@@ -20,7 +20,7 @@ To characterise an organisation there is a series of properties and relationship
 </table>
 <br>
 
-(*) If your organisation/association lacks BID or your are a legal person skip this field. You will be granted a random number.
+(*) If your organisation/association lacks BID or your are a legal person you might choose a random number or string.
 
 Some of the properties can be modified/updated. To do so navigate to the organisation profile and update them using the edit buttons. The avatar can be updated by clicking over it. Note that **_in order to update the organisation profile you need to have the administrator role._**
 <br>

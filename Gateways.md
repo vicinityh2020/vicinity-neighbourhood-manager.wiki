@@ -7,7 +7,7 @@ This section is about the gateway entity. In a real infrastructure, the a gatewa
 To be able to manage the gateways in the platform, a user needs to have the system integrator role. Having this role opens the gateways view in the sidebar,
 <br>
 
-<div align="center"><img alt="gateway 1" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-sidebar.png"/></div>
+<div align="center"><img alt="gateway 1" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-sidebar.png" width="300" height="600"/></div>
 <br>
 
 and from this view it is possible to manage all the gateways. The image below is going to be referenced in the following sub-sections to describe all its details. 
