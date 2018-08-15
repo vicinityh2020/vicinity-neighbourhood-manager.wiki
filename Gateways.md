@@ -80,7 +80,7 @@ Here we will focus on the highlighted area of the example picture. Those are the
 <div align="center"><img alt="gateway 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-profile.png"/></div>
 <br>
 
-If we click over modify the view changes and it is possible to update the name, type and password of the gateway.
+If we click over modify the view changes and it is possible to update the name and password of the gateway.
 
 <br>
 <div align="center"><img alt="gateway 3" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-gat-modify.png"/></div>
