@@ -17,12 +17,35 @@ In order to create a contract we need to follow these steps:
 
 In the subsequent points we will define the properties, relations and actions that the contract has got in order to fulfil its purpose.
 
+<br>
+<div align="center"><img alt="properties" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/*.png" width="600" height="600"/></div>
+<br>
+
 ---
 
 <details>
 <summary>Properties</summary>
 
 ---
+
+In the table is possible to see the most relevant properties, for those which are possible to update there will be a separate sub-section in the last section of this page ("Manage"). 
+
+<table>
+<tr><th>Property</th><th>Description</th><th>Update</th></tr>
+<tr><td>CTID</td><td>External ID</td><td>NO</td></tr> 
+<tr><td>IoT Owner*</td><td>Object with relevant info of the infrastructure owner</td><td>YES</td></tr>
+<tr><td>Foreign IoT*</td><td>Object with relevant info of the service owner</td><td>YES</td></tr>
+<tr><td>Status</td><td>Active or deleted</td><td>YES</td></tr> 
+<tr><td>R/W</td><td>Monitor or monitor & control</td><td>NO</td></tr>
+<tr><td>T&C</td><td>Terms and conditions</td><td>YES</td></tr>
+<tr><td>Type</td><td>Right now, only service request</td><td>NO</td></tr>
+</table>
+
+(*) IoT Owner and foreign IoT contain:
+* Users with items involved in the contract;
+* Information about the organisations the users belong to;
+* Items in the contract with a flag stating whether they are active or not;
+* Flag indicating if the terms and conditions were accepted. Only the IoT Provider and the Service Provider need to approve the T&C on behalf of the rest of users. However, each user can decide if its devices are included in the contract.
 
 ---
 
@@ -33,6 +56,21 @@ In the subsequent points we will define the properties, relations and actions th
 
 ---
 
+Each item and user involved in a contract has information of it stored in an array of contracts.
+
+<table>
+<tr><th>Property</th><th>Description</th><th>Update</th></tr>
+<tr><td>CTID</td><td>External ID</td><td>NO</td></tr> 
+<tr><td>ID</td><td>Mongo ID</td><td>NO</td></tr>
+<tr><td>imForeign</td><td>If true, user is service provider</td><td>NO</td></tr>
+<tr><td>imAdmin</td><td>If true, user is IoT Operator (or Service Provider if ImForeign = TRUE)</td><td>NO</td></tr> 
+<tr><td>approved</td><td>Indicates whether the user has agreed T&C</td><td>YES</td></tr>
+<tr><td>inactive</td><td>Array with user inactive devices</td><td>YES</td></tr>
+<tr><td>readWrite</td><td>Contract with monitor or control capabilities</td><td>NO</td></tr>
+<tr><td>contractingUser</td><td>ID of the administrator of the other side of the contract</td><td>NO</td></tr>
+<tr><td>contractingParty</td><td>ID of the organisation of the other side of the contract</td><td>NO</td></tr>
+</table>
+
 ---
 
 </details>
@@ -42,6 +80,19 @@ In the subsequent points we will define the properties, relations and actions th
 
 ---
 
+---
+
+</details>
+
+<details>
+<summary>Update items in the contract</summary>
+
+---
+
+* Update a device --> device inactive
+* Update a service --> reset contract
+
+---
 
 </details>
 
