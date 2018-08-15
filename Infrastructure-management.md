@@ -2,7 +2,7 @@ This section is focused on the infrastructure level. The properties and main fea
 
 ---
 
-* ### [Gateways](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Gateways)
+* ### [Access points](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Access-points)
 * ### [Items](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Items)
 * ### [Contracts](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Contracts)
 
