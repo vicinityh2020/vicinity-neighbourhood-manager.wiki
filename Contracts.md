@@ -18,7 +18,7 @@ In order to create a contract we need to follow these steps:
 In the subsequent points we will define the properties, relations and actions that the contract has got in order to fulfil its purpose.
 
 <br>
-<div align="center"><img alt="properties" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/*.png" width="600" height="600"/></div>
+<div align="center"><img alt="main" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-main.png" width="300" height="600"/></div>
 <br>
 
 ---
@@ -46,6 +46,8 @@ In the table is possible to see the most relevant properties, for those which ar
 * Information about the organisations the users belong to;
 * Items in the contract with a flag stating whether they are active or not;
 * Flag indicating if the terms and conditions were accepted. Only the IoT Provider and the Service Provider need to approve the T&C on behalf of the rest of users. However, each user can decide if its devices are included in the contract.
+
+
 
 ---
 
@@ -76,6 +78,56 @@ Each item and user involved in a contract has information of it stored in an arr
 </details>
 
 <details>
+<summary>Main views</summary>
+
+---
+
+### Request contract
+
+To access this view a user with IoT Operator role needs to click on the "request service" button of any eligible service.
+
+    1. Read the description of the service you are requesting. 
+    2. Select the devices/services you would like to include in the contract.
+    3. Grant control or control&monitoring permissions to the service over your infrastructure.
+    4. Read and accept the terms and conditions.
+
+<br>
+<div align="center"><img alt="request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-request.png" width="600" height="600"/></div>
+<br>
+
+### All contracts view
+
+To access this view users with "device owner", "service provider" or "IoT Operator" roles, just need to click on the sidebar the contracts link.
+
+    1. See if your organisation is providing (red flag) or using the service (green flag).
+    2. See some important information: Service name, service provider name, owner of the infrastructure, number of items in the infrastructure, status of the contract, and type and permissions.
+    3. Actions: Approve, see details and cancel contract.
+
+<br>
+<div align="center"><img alt="request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-view.png" width="1000" height="200"/></div>
+<br>
+
+### All contracts view
+
+To access this view users with "device owner", "service provider" or "IoT Operator" roles, just need to click on the sidebar the contracts link.
+
+    1. Information of the service provider and service used.
+    2. Legal description of the contract.
+    3. Items info:
+        * Name, OID, type of item, owner, status and actions.
+        * Actions are affecting status of the items in the contract. It is possible to enable, disable and remove item from the contract.
+    4. Contract action buttons:
+        * Transfer contract, accept contract, remove contract and close details.
+
+<br>
+<div align="center"><img alt="request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-detail.png" width="1000" height="500"/></div>
+<br>
+
+---
+
+</details>
+
+<details>
 <summary>Manage</summary>
 
 ---
@@ -89,8 +141,18 @@ Each item and user involved in a contract has information of it stored in an arr
 
 ---
 
-* Update a device --> device inactive
-* Update a service --> reset contract
+A system integrator may update devices or services in the infrastructure, and these items might be involved in some contracts. This could be an issue, since the updated item might have new properties or actions that were not included in the terms of conditions of previously existing contracts. To cope with this problem, the update process modifies the contracts in the following manner: 
+
+* When updating a device:
+    1. The device is put to disabled mode in all contracts.
+    2. Contracts flag the device as inactive.
+    3. The owner of the device is notified and then it is possible to revise the T&C and accept or reject them.
+    4. If the device owner accepts the conditions the device will be added to the contract again, if not, will be permanently removed.
+
+* When updating a service:
+    1. The contract is moved to the state when all parties need to approve the T&C, it suffers a reset.
+    2. The items included in the contract cannot communicate anymore, until their owners approve the new T&C.
+    3. All the users involved in the contract are notified, and once they approve the T&C, the contract is re-established.
 
 ---
 
