@@ -21,6 +21,14 @@ In the subsequent points we will define the properties, relations and actions th
 <div align="center"><img alt="main" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-main.png" width="300" height="600"/></div>
 <br>
 
+#### Important notes:
+
+* To request a service you need to be IoT operator.
+* If the contract includes devices that belong to your organisation, but you are not the owner, then the respective owners will need to agree the contract. Meanwhile, these devices will appear as inactive or disabled, and will not be reachable by the service.
+* All users with devices/services in the contract, will see the contract in their respective contracts view.
+* The IoT operator and the service provider are considered administrators of the contract. They can cancel the contract anytime unilaterally. If a user that is not admin, presses the button to remove the contract, only itself and its devices will be removed. The contract will remain with the rest of the users.
+* The items involved in the contract can be managed individually, but only by their owners.
+
 ---
 
 <details>
@@ -86,10 +94,10 @@ Each item and user involved in a contract has information of it stored in an arr
 
 To access this view a user with IoT Operator role needs to click on the "request service" button of any eligible service.
 
-    1. Read the description of the service you are requesting. 
-    2. Select the devices/services you would like to include in the contract.
-    3. Grant control or control&monitoring permissions to the service over your infrastructure.
-    4. Read and accept the terms and conditions.
+1. Read the description of the service you are requesting. 
+2. Select the devices/services you would like to include in the contract.
+3. Grant control or control&monitoring permissions to the service over your infrastructure.
+4. Read and accept the terms and conditions.
 
 <br>
 <div align="center"><img alt="request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-request.png" width="600" height="600"/></div>
@@ -99,25 +107,25 @@ To access this view a user with IoT Operator role needs to click on the "request
 
 To access this view users with "device owner", "service provider" or "IoT Operator" roles, just need to click on the sidebar the contracts link.
 
-    1. See if your organisation is providing (red flag) or using the service (green flag).
-    2. See some important information: Service name, service provider name, owner of the infrastructure, number of items in the infrastructure, status of the contract, and type and permissions.
-    3. Actions: Approve, see details and cancel contract.
+1. See if your organisation is providing (red flag) or using the service (green flag).
+2. See some important information: Service name, service provider name, owner of the infrastructure, number of items in the infrastructure, status of the contract, and type and permissions.
+3. Actions: Approve, see details and cancel contract.
 
 <br>
 <div align="center"><img alt="request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-view.png" width="1000" height="200"/></div>
 <br>
 
-### All contracts view
+### Contract detail
 
-To access this view users with "device owner", "service provider" or "IoT Operator" roles, just need to click on the sidebar the contracts link.
+To access this view users with "device owner", "service provider" or "IoT Operator" roles, just need to click on the eye icon that you will find in each contract instance of the "all contracts view".
 
-    1. Information of the service provider and service used.
-    2. Legal description of the contract.
-    3. Items info:
-        * Name, OID, type of item, owner, status and actions.
-        * Actions are affecting status of the items in the contract. It is possible to enable, disable and remove item from the contract.
-    4. Contract action buttons:
-        * Transfer contract, accept contract, remove contract and close details.
+1. Information of the service provider and service used.
+2. Legal description of the contract.
+3. Items info:
+    * Name, OID, type of item, owner, status and actions.
+    * Actions are affecting status of the items in the contract. It is possible to enable, disable and remove item from the contract.
+4. Contract action buttons:
+    * Transfer contract, accept contract, remove contract and close details.
 
 <br>
 <div align="center"><img alt="request" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-detail.png" width="1000" height="500"/></div>
@@ -131,6 +139,56 @@ To access this view users with "device owner", "service provider" or "IoT Operat
 <summary>Manage</summary>
 
 ---
+
+### Create a contract
+
+1. Select a service and click "Request service". Do it from the services view or from a service profile.
+2. The "request service view" opens, there you can see all the information about the service you are requesting and select the items that you would like to share with it. Also it is possible to grant read or read/write permissions to the service over your devices.
+3. Once you agree the terms and conditions, it is possible to submit the contract request.
+4. Now the contract appears in the "all contracts view" (sidebar menu). The contract will be active once the service provider accepts the request.
+5. All parties should receive notifications with the status of the contract. 
+
+<br>
+<div align="center"><img alt="request-ct" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-request-service.png" width="1000" height="500"/></div>
+<br>
+
+### Accept, see or remove a contract
+
+Within the "all contracts view" you have several actions for each contract. 
+
+* See details: Represented by an eye. Opens the "contract detail view".
+* Accept a contract: Green check sign.
+    * If you are an administrator: Accepts contract.
+    * If you are a normal user: Enables your devices in the contract.
+* Remove contract: Red cross.
+    * If you are an administrator: Removes contract.
+    * If you are a normal user: Removes you and your items from the contract.
+
+<br>
+<div align="center"><img alt="actions" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-actions.png" width="400" height="200"/></div>
+<br>
+
+### Transfer a contract
+
+It is possible to transfer the responsibility of being the administrator of a contract.
+
+To do so click in the exchange button in the "contract detail view" and select a suitable recipient for the responsibility. That would be some user with the IoT Operator role.
+
+<br>
+<div align="center"><img alt="move" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-actions-move.png" width="400" height="100"/></div>
+<br>
+
+### Enable, disable and remove devices within a contract
+
+Each item can be managed individually by its owner. To do so, navigate to the "contract detail view" and at the bottom you will see all the items. Only those which are your will have actions available.
+
+Enabling (green check) and disabling (pause sign) keep the item in the contract. A disabled/inactive device cannot be reached by the service.
+
+Removing (red cross) a device, deletes all links of the device with the contract. After removing the device it is not possible to enable it back.
+
+<br>
+<div align="center"><img alt="device" src="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Images/img-contracts-device-actions.png" width="400" height="200"/></div>
+<br>
 
 ---
 
@@ -153,8 +211,6 @@ A system integrator may update devices or services in the infrastructure, and th
     1. The contract is moved to the state when all parties need to approve the T&C, it suffers a reset.
     2. The items included in the contract cannot communicate anymore, until their owners approve the new T&C.
     3. All the users involved in the contract are notified, and once they approve the T&C, the contract is re-established.
-
----
 
 </details>
 
