@@ -6,17 +6,21 @@ In case you just want to make use of the platform please proceed to the next sec
 ## Pre-requisites
 
 * [GIT](https://git-scm.com/)
-* [NodeJS](http://nodejs.org/)
+* [NodeJS](http://nodejs.org/) v8.11.* recommended
 
 ## Get the web application
 #### Create and navigate to the folder where the repository should be cloned:
- * mkdir /var/www
- * cd /var/www
+
+* mkdir /var/www/html
+* cd /var/www/html
+
 #### Clone the repository and rename the folder:
- * git clone https://jalmela@bitbucket.org/bavenir/vicinity.git
- * mv /var/www/vicinity-neighbourhood-manager /var/www/vicinity
+
+* git clone https://jalmela@bitbucket.org/bavenir/vicinity.git
+
 #### Point the webApp to the API URL:
-* cd /var/www/vicinity/vicinityManager/client/app
+
+* cd /var/www/html/vicinity/vicinityManager/client/app
 * sudo vim env.js
 * Comment all the lines except the first
 * Add at the bottom: this.env.apiUrl = "http://<IP>:<PORT>"
@@ -38,64 +42,89 @@ gpg:               imported: 1  (RSA: 1)
 ###### After adding the repository details, update the packages list and install the MongoDB package.
 * sudo apt-get update
 * sudo apt-get install -y mongodb-org
+###### Create target folders for mongo and give permissions to the mongo user on that folders.   
+* mkdir /data/db
+* chown -R mongodb:mongodb /data/db
+* chown -R mongodb:mongodb /var/lib/mongodb
+###### Configuration file -- /etc/mongod.conf
+###### Set paths in configuration file (/etc/mongod.conf) to:
+* Storage --> dbPath: /data/db
+* SystemLog --> path: /var/log/mongodb/mongod.log
 ###### Once MongoDB installs, start the service, and ensure it starts when your server reboots:
 * sudo systemctl enable mongod.service
 * sudo systemctl start mongod
-* sudo systemctl status mongod – Check it runs properly
-
-#### VERY IMPORTANT
-###### Create target folders for mongo and give permissions to the mongo user on that folders.   
-* Mkdir /data/db
-* Chown -R mongodb:mongodb /data/db
-* Chown -R mongodb:mongodb /var/lib/mongodb
-#### Configuration file -- /etc/mongod.conf
-###### Set paths to:
-* Storage --> dbPath: /data/db
-* SystemLog --> path: /var/log/mongodb/mongod.log
+* sudo systemctl status mongod  (Check it runs properly)
 
 ## Run the client
 #### Install Angular Web App
 * sudo npm install -g bower
-* cd /var/www/vicinity/vicinityManager/client
+* cd /var/www/html/vicinity/vicinityManager/client
 * sudo bower install --allow-root
 * sudo npm install
-#### Install NGINX -- https://www.nginx.com/resources/wiki/start/
-* sudo apt-get update
-* sudo apt-get upgrade
-* sudo apt-get install nginx
-#### Configure NGINX
-* https://www.linode.com/docs/web-servers/nginx/how-to-configure-nginx
-#### Backup the old configuration
-* cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup
-* sudo service nginx reload
-#### Create server files and paste the script below
-* sudo touch /etc/nginx/sites-available/vicinity
-* sudo touch /etc/nginx/sites-enabled/vicinity
-#### Script vicinity
-
+#### Install Apache
+* sudo apt-get install apache2
+#### Configure apache
+* cd /etc/apache2/sites-available
+* sudo touch [server-name].conf
+* Create conf:
 ```
-server {
-listen 80 default_server;
-listen [::]:80 default_server;
+<VirtualHost *:80>
+        ServerName [server name]
 
-root /var/www/vicinity/vicinityManager/client/app;
+        ServerAdmin [admin mail]
+        DocumentRoot [location of your index file]
 
-# Add index.php to the list if you are using PHP
-index index.html index.htm index.nginx-debian.html;
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
 
-server_name _;
+        Redirect permanent / [server name]
+</VirtualHost>
 
-location / {
-# First attempt to serve request as file, then
-# as directory, then fall back to displaying a 404.
-try_files $uri $uri/ =404;
-}
-}
+<IfModule mod_ssl.c>
+        <VirtualHost _default_:443>
+                ServerAdmin [admin mail]
 
-```
-#### Run the service
-* sudo rm /etc/nginx/sites-enabled/default
-* sudo service nginx restart
+                DocumentRoot [location of your index file]
+
+                ErrorLog ${APACHE_LOG_DIR}/error.log
+                CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+                SSLEngine on
+
+                #   A self-signed (snakeoil) certificate can be created by installing
+                #   the ssl-cert package. See
+                #   /usr/share/doc/apache2/README.Debian.gz for more info.
+                #   If both key and certificate are stored in the same file, only the
+                #   SSLCertificateFile directive is needed.
+                SSLCertificateFile      [ cert file ]
+                SSLCertificateKeyFile   [ key file ]
+
+                <FilesMatch "\.(cgi|shtml|phtml|php)$">
+                                SSLOptions +StdEnvVars
+                </FilesMatch>
+                <Directory /usr/lib/cgi-bin>
+                                SSLOptions +StdEnvVars
+                </Directory>
+
+                BrowserMatch "MSIE [2-6]" \
+                                nokeepalive ssl-unclean-shutdown \
+                                downgrade-1.0 force-response-1.0
+                # MSIE 7 and newer should be able to use keepalive
+                BrowserMatch "MSIE [17-9]" ssl-unclean-shutdown
+
+        </VirtualHost>
+</IfModule>
+``` 
+
+* Save your conf file
+* Disable default site
+    * sudo a2dissite 000-default.conf
+* Enable your site 
+    * sudo a2ensite [your server].conf
+* Enable SSL
+    * sudo a2enmod ssl
+* Start the service
+    * sudo service apache2 start
 
 ## Run the server
 #### Install Node JS app
@@ -282,6 +311,48 @@ db. useraccounts.insert({
 * db.useraccounts.update({'organisation': organisationName},{'accountOf': { $push:{'id': < user MongoId >, 'extid': "admin@admin.com" }}})
 ###### Try to log in
 * Navigate your browser to the app domain and use the mail and password to do the first log in.
+
+## Old 
+
+### Server configuration using NGINX
+
+#### Install NGINX -- https://www.nginx.com/resources/wiki/start/
+* sudo apt-get update
+* sudo apt-get upgrade
+* sudo apt-get install nginx
+#### Configure NGINX
+* https://www.linode.com/docs/web-servers/nginx/how-to-configure-nginx
+#### Backup the old configuration
+* cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup
+* sudo service nginx reload
+#### Create server files and paste the script below
+* sudo touch /etc/nginx/sites-available/vicinity
+* sudo touch /etc/nginx/sites-enabled/vicinity
+#### Script vicinity
+
+```
+server {
+listen 80 default_server;
+listen [::]:80 default_server;
+
+root /var/www/vicinity/vicinityManager/client/app;
+
+# Add index.php to the list if you are using PHP
+index index.html index.htm index.nginx-debian.html;
+
+server_name _;
+
+location / {
+# First attempt to serve request as file, then
+# as directory, then fall back to displaying a 404.
+try_files $uri $uri/ =404;
+}
+}
+
+```
+#### Run the service
+* sudo rm /etc/nginx/sites-enabled/default
+* sudo service nginx restart
 
 ---
 
