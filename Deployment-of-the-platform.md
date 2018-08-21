@@ -50,6 +50,8 @@ gpg:               imported: 1  (RSA: 1)
 ###### Set paths in configuration file (/etc/mongod.conf) to:
 * Storage --> dbPath: /data/db
 * SystemLog --> path: /var/log/mongodb/mongod.log
+* _**See at the end how to add users to MONGO if you want to use authorization for security**_
+* _**BE CAREFUL WITH THE SPACES -- YAML FORMAT**_
 ###### Once MongoDB installs, start the service, and ensure it starts when your server reboots:
 * sudo systemctl enable mongod.service
 * sudo systemctl start mongod
@@ -188,7 +190,8 @@ foreverApp="forever"
 # PORT
 export PORT={port}
 # MONGO DB URL
-export VCNT_MNGR_DB={mongo connection string}
+# export VCNT_MNGR_DB="mongodb://[name]:[pwd]@[IP or localhost]:[port]/vicinity_neighbourhood_manager
+export VCNT_MNGR_DB="mongodb://localhost:27017/vicinity_neighbourhood_manager"
 # Comm Server URL and token
 export commServerToken={user:password}
 export commServerUrl={url}
@@ -359,6 +362,42 @@ try_files $uri $uri/ =404;
 #### Run the service
 * sudo rm /etc/nginx/sites-enabled/default
 * sudo service nginx restart
+
+## OPTIONAL
+
+### Add authentication to MONGO
+#### Create admin user
+* mongo
+* Now in mongo CLI...
+* > use admin
+* Create admin ...
+```
+> db.createUser({
+     user: "name",
+     pwd: "pwd",
+     roles : [{
+          role : "userAdminAnyDatabase",
+          db : "admin"
+     }]
+  })
+```
+* > quit()
+* mongo -u [user] -p [pwd] --authenticationDatabase "admin"
+* > use vicinity_neighbourhood_manager
+* Create user ...
+```
+> db.createUser({
+     user: "name",
+     pwd: "pwd",
+     roles : [{
+          role : "readWrite",
+          db : "vicinity_neighbourhood_manager"
+     }]
+  })
+```
+* quit()
+* sudo service mongod restart
+* Remember to update /etc/init.d/vcnt_server with the new MONGO connection string with authentication. Just uncomment and complete the URL that has user and password
 
 ---
 
