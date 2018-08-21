@@ -137,7 +137,7 @@ gpg:               imported: 1  (RSA: 1)
 
 #### Create a service
 * sudo touch /etc/init.d/vcnt_server
-* sudo chmod a+x /etc/init.d/ vcnt_server
+* sudo chmod a+x /etc/init.d/vcnt_server
 * sudo update-rc.d vcnt_server defaults
 
 #### Script
@@ -157,13 +157,13 @@ gpg:               imported: 1  (RSA: 1)
 #      (UNINSTALL : chkconfig --level 35 scriptname off)
 #
 # chkconfig:         2345 90 60
-# Provides:          /var/www/vicinity/vicinityManager/server/bin/www
+# Provides:          /var/www/html/vicinity/vicinityManager/server/bin/www
 # Required-Start:    $remote_fs $syslog
 # Required-Stop:     $remote_fs $syslog
 # Default-Start:     2 3 4 5
 # Default-Stop:      0 1 6
 # Short-Description: forever running /var/www/vicinity/vicinityManager/server/bin/www
-# Description:       /var/www/vicinity/vicinityManager/server/bin/www
+# Description:       /var/www/html/vicinity/vicinityManager/server/bin/www
 ### END INIT INFO
 #
 # initd a node app
@@ -180,27 +180,32 @@ logFile="/var/log/vicinity/vcnt_server.log"
 outFile="/var/log/vicinity/vcnt_server.out"
 errFile="/var/log/vicinity/vcnt_server.err"
 command="node"
-nodeApp="/var/www/vicinity/vicinityManager/server/bin/www"
+nodeApp="/var/www/html/vicinity/vicinityManager/server/bin/www"
 foreverApp="forever"
 
 
 ### EXPORT environmental variables
 # PORT
-export PORT=3000
+export PORT={port}
 # MONGO DB URL
-export VCNT_MNGR_DB=<YOUR MONGO CONNECTION STRING>
+export VCNT_MNGR_DB={mongo connection string}
 # Comm Server URL and token
-export commServerToken=<YOUR COMM SERVER ACCESS TOKEN>
-export commServerUrl=<YOUR COMM SERVER URL>
+export commServerToken={user:password}
+export commServerUrl={url}
 # JWT Token secret
-export jwtTokenSecret=<YOUR JWT SECRET>
+export jwtTokenSecret={secret key}
 # Semantic Repository URL
-export semanticRepoUrl=<YOUR SEMANTIC REPOSITORY URL>
+export semanticRepoUrl={url}
+export enabledAdapters={semantic repo adapters}
 # SMTP configuration
-export smtpHost=<SMTP SERVER HOST>
-export smtpUser=<SMTP SERVER USER>
-export smtpPassword=<SMTP SERVER PASSWORD>
-export mailServer=<NO REPLY MAIL>
+export smtpHost={host}
+export smtpUser={mail} 
+export smtpPassword={password}
+export mailServer={mail}
+export approverMail={mail}
+# Certificates
+export cert={certificate}
+export key={private key}
 
 start() {
    echo "Starting $nodeApp"
@@ -252,6 +257,7 @@ case "$1" in
         ;;
 esac
 exit $RETVAL
+
 ```
 
 #### Run service
