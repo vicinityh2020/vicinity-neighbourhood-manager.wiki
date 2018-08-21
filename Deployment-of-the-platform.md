@@ -396,6 +396,13 @@ try_files $uri $uri/ =404;
   })
 ```
 * quit()
+* vim /etc/mongod.conf
+* Add or uncomment
+```
+security
+  authorization: 'enabled'
+```
+* Save file
 * sudo service mongod restart
 * Remember to update /etc/init.d/vcnt_server with the new MONGO connection string with authentication. Just uncomment and complete the URL that has user and password
 
