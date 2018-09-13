@@ -15,7 +15,7 @@ The users can set privacy levels to each device and service they have registered
 In order to register device and service user needs to create so called gateway and set-up VICINITY Gateway and VICINITY Adapter to connect his devices and services to VICINITY Platofrm. To set-up VICINITY Gateway and VICINITY Adapter please consult following repositories:
 
 * [VICINITY Agent](https://github.com/vicinityh2020/vicinity-agent);
-* [VICINITY Gateway API](TBD);
+* [VICINITY Gateway API](https://github.com/vicinityh2020/vicinity-gateway-api/tree/master/doc/Integrator%20handbook);
 * [VICINITY Neighbourhood Manager API](https://documenter.getpostman.com/view/2413103/vcnt-api-documentation/RVg29U8c).
 
 VICINITY Neighbourhood Manager is publicly accessible over the [internet](https://vicinity.bavenir.eu).
@@ -25,4 +25,3 @@ VICINITY Neighbourhood Manager is publicly accessible over the [internet](https:
 <div align="right">
 <a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Build-the-platform">➡️</a>
 </div>
-
