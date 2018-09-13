@@ -10,6 +10,10 @@ Quick reference for knowing where to find the main features and get up to speed 
 
 Description of the interactions between the different entities that are part of the app. It is a help to understand how organisations, users and items relate to each other.
 
+* ### [Quick start](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Quick-start)
+
+First steps to follow when starting to use the platform.
+
 ---
 
 <div align="right">
