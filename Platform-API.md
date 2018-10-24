@@ -2,4 +2,4 @@ The platform offers a way to programatically use some of its functionalities. Th
 
 Everyone with a valid organisation registered can use the API and all the documentation is available following the  link below:
 
-[API Documentation](https://documenter.getpostman.com/view/2413103/vcnt-api-documentation/RVg29U8c)
+[API Documentation](https://vicinityh2020.github.io/vicinity-neighbourhood-manager-api/)
