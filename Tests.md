@@ -1,4 +1,4 @@
-There have been set up some tests to check some of the functionalities of the platform. There is a special focus on the API. We will see in this section how to run the tests.
+There have been set up some tests to check some of the functionalities of the platform. There is a special focus on the API. We will see in this section how to run the tests. This functionality is available for the server only. (Navigate to the server root folder to execute the scripts that you will find below)
 
 ### Steps to follow:
 ##### Set up a test db:
