@@ -72,7 +72,7 @@ There have been set up some tests to check some of the functionalities of the pl
 
 * Once the db is ready replace in the package JSON the script test with the following:
 
-<code>"test": "env=test VCNT_MNGR_DB=mongodb://test:test@<YOUR IP or LOCALHOST>:27017/nmapitest nyc mocha './test/**/*.spec.js'"</code>
+<code>"test": "env=test VCNT_MNGR_DB=mongodb://test:test@ < YOUR IP or LOCALHOST > :27017/nmapitest nyc mocha './test/**/*.spec.js'"</code>
 
 * To run the test execute:
 
