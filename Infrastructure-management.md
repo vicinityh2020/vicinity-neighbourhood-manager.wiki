@@ -10,5 +10,5 @@ This section is focused on the infrastructure level. The properties and main fea
 
 <div align="right">
 <a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Organisation-and-user-management">⬅️</a>
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/FAQ">➡️</a>
+<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-evaluation">➡️</a>
 </div>
