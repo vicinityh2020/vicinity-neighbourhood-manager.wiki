@@ -14,5 +14,5 @@ Find information about how to resolve common issues or use certain functionaliti
 ---
 
 <div align="right">
-<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Infrastructure-management">⬅️</a>
+<a href="https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-evaluation">⬅️</a>
 </div>
