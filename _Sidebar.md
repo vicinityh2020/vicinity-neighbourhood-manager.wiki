@@ -4,4 +4,5 @@
 4. [Registration](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Registration)
 5. [Organisation and user management](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Organisation-and-user-management)
 6. [Infrastructure management](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Infrastructure-management)
-7. [FAQ](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Faq)
+7. [Platform evaluation](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Platform-evaluation)
+8. [FAQ](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Faq)
