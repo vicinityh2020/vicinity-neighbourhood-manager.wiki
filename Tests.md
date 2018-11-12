@@ -1,10 +1,12 @@
 There have been set up some tests to check some of the functionalities of the platform. There is a special focus on the API. We will see in this section how to run the tests.
 
 ### Steps to follow:
-* Set up a test db:
-    * Create a clean mongo database. We will assume the name "nmapitest".
-    * Authorize one user to make use of this database. We will assume user and password to be "test".
-    * Insert a first user in "users" and organisation in "useraccounts" into the db "nmapitest":
+##### Set up a test db:
+(In the section [Platform deployment](https://github.com/vicinityh2020/vicinity-neighbourhood-manager/wiki/Deployment-of-the-platform), there is more info regarding how to setup Mongo, create users or add authorisation to access databases)
+* Create a clean mongo database. We will assume the name "nmapitest".
+* Authorize one user to make use of this database. We will assume user and password to be "test".
+* Insert a first user in "users" and organisation in "useraccounts" into the db "nmapitest":
+
 <hr>
 <code>db.useraccounts.insert({
     "avatar" : "",
